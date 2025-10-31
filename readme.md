@@ -1,3 +1,3 @@
-# new file
+# README.MD
 
-print(hellow world!)
+new repository for Rokey0621 project
